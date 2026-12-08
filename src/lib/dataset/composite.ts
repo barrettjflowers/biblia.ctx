@@ -376,19 +376,19 @@ const insights: Cononical[] = [
 		title: 'Egypt, Egyptian',
 		description: 'An ancient nation and civilization along the Nile River, where Abraham, Joseph, and Jacob\'s family sojourned, and from which the Israelites were delivered through Moses.',
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Egypt-Egyptian/',
-		href: 'WIP',
+		href: '',
 		scripture: [],
-		date: '1657bce-70ce',
+		date: 'c.1943bce-70ce',
 		tags: []
 	},
 	{
 		id: 'elijah',
 		title: 'Elijah',
-		description: 'A prophet of the northern kingdom of Israel who confronted King Ahab and Queen Jezebel, defeated the prophets of Baal on Mount Carmel, and was taken to heaven in a whirlwind.',
+		description: 'A prophet of the northern kingdom of Israel who confronted King Ahab and Queen Jezebel, defeated the prophets of Baal on Mount Carmel, and was carried off in a windstorm to another prophetic assignment.',
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Elijah/',
 		href: '',
 		scripture: [],
-		date: 'c.940bce-c.905bce',
+		date: 'c.940bce-c.907bce',
 		tags: []
 	},
 	{
@@ -398,17 +398,17 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Elisha/',
 		href: '',
 		scripture: [],
-		date: 'c.917bce-913bce',
+		date: 'c.923bce-c.857bce',
 		tags: []
 	},
 	{
 		id: 'ephesus',
 		title: 'Ephesus',
-		description: 'A major city of the Roman province of Asia, site of the temple of Artemis and a prominent Christian congregation to which Paul wrote a letter and addressed from Miletus.',
+		description: 'A major city of the Roman province of Asia, site of the temple of Artemis and a prominent Christian congregation to which Paul wrote a letter and whose older men he addressed at Miletus.',
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Ephesus/',
 		href: '',
 		scripture: [],
-		date: '356bce-53ce',
+		date: 'c.52ce-c.55ce',
 		tags: []
 	},
 	{
@@ -428,7 +428,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Esther-Book-Of/',
 		href: '',
 		scripture: [],
-		date: '493bce-475bce',
+		date: '493bce-c.475bce',
 		tags: []
 	},
 	{
@@ -438,7 +438,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Ethiopia/',
 		href: '',
 		scripture: [],
-		date: '246bce',
+		date: '',
 		tags: []
 	},
 	{
@@ -448,7 +448,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Exodus/',
 		href: '',
 		scripture: [],
-		date: '1933bce-1513bce',
+		date: '1513bce',
 		tags: []
 	},
 	{
@@ -458,7 +458,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Ezekiel/',
 		href: '',
 		scripture: [],
-		date: '617bce-c.591bce',
+		date: '613bce-c.591bce',
 		tags: []
 	},
 	{
@@ -468,7 +468,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Ezekiel-Book-Of/',
 		href: '',
 		scripture: [],
-		date: 'c.591bce',
+		date: '613bce-c.591bce',
 		tags: []
 	},
 	{
@@ -478,7 +478,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Ezion-Geber/',
 		href: '',
 		scripture: [],
-		date: '998bce-c.911bce',
+		date: 'c.1474bce-c.919bce',
 		tags: []
 	},
 	{
@@ -488,7 +488,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Ezra/',
 		href: '',
 		scripture: [],
-		date: '537bce',
+		date: '468bce-455bce',
 		tags: []
 	},
 	{
@@ -498,7 +498,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Festus/',
 		href: '',
 		scripture: [],
-		date: '54ce-58ce',
+		date: 'c.58ce',
 		tags: []
 	},
 	{
@@ -508,7 +508,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Firstfruits/',
 		href: '',
 		scripture: [],
-		date: '33ce',
+		date: '1513bce',
 		tags: []
 	},
 	{
@@ -518,7 +518,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Galatia/',
 		href: '',
 		scripture: [],
-		date: 'c.277bce',
+		date: 'c.47ce-c.64ce',
 		tags: []
 	},
 	{
@@ -528,7 +528,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Galilee/',
 		href: '',
 		scripture: [],
-		date: 'c.32ce',
+		date: 'c.759bce-33ce',
 		tags: []
 	},
 	{
@@ -538,17 +538,17 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Genesis-Book-Of/',
 		href: '',
 		scripture: [],
-		date: '1657bce-1513bce',
+		date: '4026bce-1657bce',
 		tags: []
 	},
 	{
 		id: 'gethsemane',
 		title: 'Gethsemane',
-		description: 'A garden at the foot of the Mount of Olives where Jesus prayed in agony the night before his crucifixion and where he was betrayed by Judas and arrested.',
+		description: 'A garden on or near the Mount of Olives where Jesus prayed in agony the night before his crucifixion and where he was betrayed by Judas and arrested.',
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Gethsemane/',
 		href: '',
 		scripture: [],
-		date: '33ce-c.70ce',
+		date: '33ce',
 		tags: []
 	},
 	{
@@ -558,17 +558,17 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Gilead/',
 		href: '',
 		scripture: [],
-		date: '997bce-759bce',
+		date: 'c.1473bce-c.759bce',
 		tags: []
 	},
 	{
 		id: 'hazael',
 		title: 'Hazael',
-		description: 'A Syrian king of Damascus who oppressed Israel during the reign of Jehu and was used as an instrument of God\'s judgment.',
+		description: 'A Syrian king of Damascus who oppressed Israel during the reigns of Jehu and Jehoahaz and was used as an instrument of God\'s judgment.',
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Hazael/',
 		href: '',
 		scripture: [],
-		date: 'c.876bce-c.846bce',
+		date: 'c.905bce-c.859bce',
 		tags: []
 	},
 	{
@@ -578,27 +578,27 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Hebrews-Letter-To-The/',
 		href: '',
 		scripture: [],
-		date: 'c.61ce-70ce',
+		date: 'c.61ce',
 		tags: []
 	},
 	{
 		id: 'hebrew-scriptures',
 		title: 'Hebrew Scriptures',
-		description: 'The 39 books of the Bible written in Hebrew and Aramaic, forming the Old Testament canon, recording God\'s dealings with Israel and containing messianic prophecies.',
+		description: 'The 39 books of the Bible written in Hebrew and Aramaic, forming the Hebrew canon, recording God\'s dealings with Israel and containing messianic prophecies.',
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Hebrew-Scriptures/',
 		href: '',
 		scripture: [],
-		date: 'c.280bce',
+		date: 'c.1513bce-c.443bce',
 		tags: []
 	},
 	{
 		id: 'herod-party-followers-of',
 		title: 'Herod, Party Followers of',
-		description: 'A political faction among the Jews during Jesus\' time who supported the Herodian dynasty and collaborated with the Romans, often opposing Jesus.',
+		description: 'A political faction among the Jews during Jesus\' time who supported the Herodian dynasty, which held its authority from Rome, and joined the Pharisees in plotting against Jesus.',
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Herod-Party-Followers-Of/',
 		href: '',
 		scripture: [],
-		date: '31ce',
+		date: '31ce-33ce',
 		tags: []
 	},
 	{
@@ -618,17 +618,17 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Hezekiah/',
 		href: '',
 		scripture: [],
-		date: '732bce-717bce',
+		date: '745bce-717bce',
 		tags: []
 	},
 	{
 		id: 'hittites',
 		title: 'Hittites',
-		description: 'An ancient people of Anatolia who established a powerful empire, appearing in the Bible as inhabitants of Canaan and as one of the nations Israel was to dispossess.',
+		description: 'A Hamitic people descended from Heth the son of Canaan, living mainly in the mountainous regions of Canaan and one of the seven nations Israel was to dispossess.',
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Hittites/',
 		href: '',
 		scripture: [],
-		date: '905bce-537bce',
+		date: '1943bce-468bce',
 		tags: []
 	},
 	{
@@ -638,13 +638,13 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Isaac/',
 		href: '',
 		scripture: [],
-		date: '1738bce-1513bce',
+		date: '1918bce-1738bce',
 		tags: []
 	},
 	{
 		id: 'jacob',
 		title: 'Jacob',
-		description: 'The son of Isaac and Rebekah, who received the birthright and blessing from his father, fathered the 12 tribes of Israel, and was renamed Israel.',
+		description: 'The son of Isaac and Rebekah, who bought the birthright from Esau, received his father\'s blessing, fathered the 12 tribes of Israel, and was renamed Israel.',
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jacob/',
 		href: '',
 		scripture: [],
@@ -654,11 +654,11 @@ const insights: Cononical[] = [
 	{
 		id: 'jehovah',
 		title: 'Jehovah',
-		description: 'The personal name of God, meaning He Causes to Become, revealed to Moses at the burning bush and used nearly 7,000 times in the Hebrew Scriptures.',
+		description: 'The personal name of God, meaning He Causes to Become, used by humans from Eve onward, given fuller meaning to Moses at the burning bush, and found nearly 7,000 times in the Hebrew Scriptures.',
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jehovah/',
 		href: '',
 		scripture: [],
-		date: '537bce-384ce',
+		date: '',
 		tags: []
 	},
 	{
@@ -668,7 +668,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jephthah/',
 		href: '',
 		scripture: [],
-		date: 'c.1173bce',
+		date: 'c.1173bce-c.1167bce',
 		tags: []
 	},
 	{
@@ -678,7 +678,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jericho/',
 		href: '',
 		scripture: [],
-		date: '1473bce-607bce',
+		date: '1473bce-33ce',
 		tags: []
 	},
 	{
@@ -688,7 +688,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jeroboam/',
 		href: '',
 		scripture: [],
-		date: 'c.998bce-c.792bce',
+		date: 'c.998bce-c.977bce',
 		tags: []
 	},
 	{
@@ -698,7 +698,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jerusalem/',
 		href: '',
 		scripture: [],
-		date: '1070bce-70ce',
+		date: 'c.1943bce-70ce',
 		tags: []
 	},
 	{
@@ -708,7 +708,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jesus-Christ/',
 		href: '',
 		scripture: [],
-		date: '12ce-c.29ce',
+		date: 'c.2bce-33ce',
 		tags: []
 	},
 	{
@@ -718,27 +718,27 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Job/',
 		href: '',
 		scripture: [],
-		date: '1657bce-c.1613bce',
+		date: 'c.1613bce-c.1473bce',
 		tags: []
 	},
 	{
 		id: 'john-good-news-according-to',
 		title: 'John, Good News According to',
-		description: 'The fourth Gospel, written by the apostle John, emphasizing Jesus\' divinity and featuring his discourses, signs, and the I AM statements.',
+		description: 'The last of the four Gospels, written by the apostle John, presenting Jesus as the Christ the Son of God through his discourses, signs, and close relationship with the Father.',
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/John-Good-News-According-To/',
 		href: '',
 		scripture: [],
-		date: 'c.44ce-c.98ce',
+		date: 'c.98ce',
 		tags: []
 	},
 	{
 		id: 'jubilee',
 		title: 'Jubilee',
-		description: 'The 50th year proclaimed by trumpet throughout Israel, when debts were forgiven, slaves were freed, and ancestral lands were returned to their original owners.',
+		description: 'The 50th year, proclaimed by the sounding of a ram\'s horn throughout Israel, when Hebrew slaves were freed and hereditary lands were returned to their original owners.',
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jubilee/',
 		href: '',
 		scripture: [],
-		date: '1424bce-33ce',
+		date: '1424bce-607bce',
 		tags: []
 	},
 	{
@@ -748,7 +748,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Judea/',
 		href: '',
 		scripture: [],
-		date: '66ce-70ce',
+		date: 'c.2bce-70ce',
 		tags: []
 	},
 	{
@@ -758,7 +758,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Lachish/',
 		href: '',
 		scripture: [],
-		date: '981bce-607bce',
+		date: 'c.1473bce-607bce',
 		tags: []
 	},
 	{
@@ -778,7 +778,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Luke/',
 		href: '',
 		scripture: [],
-		date: '33ce-61ce',
+		date: 'c.50ce-c.65ce',
 		tags: []
 	},
 	{
@@ -788,13 +788,13 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Lystra/',
 		href: '',
 		scripture: [],
-		date: '49ce',
+		date: 'c.47ce-c.49ce',
 		tags: []
 	},
 	{
 		id: 'maher-shalal-hash-baz',
 		title: 'Maher-shalal-hash-baz',
-		description: 'A symbolic name meaning Swift Is the Booty, Fast Is the Plunder, given to Isaiah\'s son as a prophecy of Assyria\'s impending conquest.',
+		description: 'A prophetic name meaning Hurry, O Spoil! He Has Made Haste to the Plunder, given to Isaiah\'s second son as a sign of Assyria\'s impending conquest of Damascus and Samaria.',
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Maher-Shalal-Hash-Baz/',
 		href: '',
 		scripture: [],
@@ -814,11 +814,11 @@ const insights: Cononical[] = [
 	{
 		id: 'matthew-good-news-according-to',
 		title: 'Matthew, Good News According to',
-		description: 'The first Gospel, written by the tax collector Matthew, emphasizing Jesus as the promised Messiah and fulfillment of Hebrew prophecies.',
+		description: 'The first Gospel, written by the former tax collector and apostle Matthew, emphasizing Jesus as the promised Messiah and fulfillment of Hebrew Scripture prophecies.',
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Matthew-Good-News-According-To/',
 		href: '',
 		scripture: [],
-		date: '33ce-70ce',
+		date: '2bce-33ce',
 		tags: []
 	},
 	{
@@ -828,7 +828,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Medes-Media/',
 		href: '',
 		scripture: [],
-		date: '877bce',
+		date: '740bce-33ce',
 		tags: []
 	},
 	{
@@ -838,7 +838,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Melchizedek/',
 		href: '',
 		scripture: [],
-		date: '1933bce',
+		date: 'c.1933bce',
 		tags: []
 	},
 	{
@@ -858,7 +858,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Nabonidus/',
 		href: '',
 		scripture: [],
-		date: 'c.539bce-522bce',
+		date: 'c.556bce-539bce',
 		tags: []
 	},
 	{
@@ -878,7 +878,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Nebuchadnezzar/',
 		href: '',
 		scripture: [],
-		date: '588bce-582bce',
+		date: '624bce-582bce',
 		tags: []
 	},
 	{
@@ -888,7 +888,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Nehemiah/',
 		href: '',
 		scripture: [],
-		date: '455bce',
+		date: '455bce-c.443bce',
 		tags: []
 	},
 	{
@@ -898,7 +898,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Nehemiah-Book-Of/',
 		href: '',
 		scripture: [],
-		date: '455bce-443bce',
+		date: '456bce-c.443bce',
 		tags: []
 	},
 	{
@@ -908,7 +908,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Nineveh/',
 		href: '',
 		scripture: [],
-		date: '632bce-625bce',
+		date: 'c.844bce-632bce',
 		tags: []
 	},
 	{
@@ -924,11 +924,11 @@ const insights: Cononical[] = [
 	{
 		id: 'palestine',
 		title: 'Palestine',
-		description: 'The land area between the Mediterranean Sea and the Jordan River, named after the Philistines, the biblical Promised Land of Israel.',
+		description: 'The land at the eastern end of the Mediterranean once occupied by the nation of Israel, named after Philistia and also called the Promised Land.',
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Palestine/',
 		href: '',
 		scripture: [],
-		date: '638ce',
+		date: '',
 		tags: []
 	},
 	{
@@ -938,7 +938,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Paul/',
 		href: '',
 		scripture: [],
-		date: '33ce-36ce',
+		date: 'c.34ce-c.65ce',
 		tags: []
 	},
 	{
@@ -948,13 +948,13 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Pentateuch/',
 		href: '',
 		scripture: [],
-		date: '1657bce-c.1473bce',
+		date: '4026bce-1473bce',
 		tags: []
 	},
 	{
 		id: 'pentecost',
 		title: 'Pentecost',
-		description: 'A Jewish festival occurring 50 days after Passover, when the holy spirit was poured out on the disciples in Jerusalem, marking the beginning of the Christian congregation.',
+		description: 'The Festival of Weeks, held on the 50th day from Nisan 16, when the holy spirit was poured out on the disciples in Jerusalem, marking the beginning of the Christian congregation.',
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Pentecost/',
 		href: '',
 		scripture: [],
@@ -968,13 +968,13 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Pergamum/',
 		href: '',
 		scripture: [],
-		date: 'c.420bce-133bce',
+		date: 'c.96ce',
 		tags: []
 	},
 	{
 		id: 'persia-persians',
 		title: 'Persia, Persians',
-		description: 'An empire that succeeded Babylon under Cyrus the Great, allowing the Jews to return to their homeland, and later figured in prophecies of Daniel.',
+		description: 'An empire that succeeded Babylon under Cyrus the Great, allowing the Jews to return to their homeland, and that figured in the prophecies of Daniel.',
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Persia-Persians/',
 		href: '',
 		scripture: [],
@@ -988,7 +988,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Peter/',
 		href: '',
 		scripture: [],
-		date: '33ce-49ce',
+		date: '29ce-c.64ce',
 		tags: []
 	},
 	{
@@ -998,17 +998,17 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Phoenicia/',
 		href: '',
 		scripture: [],
-		date: '31ce-c.58ce',
+		date: 'c.1100bce-c.58ce',
 		tags: []
 	},
 	{
 		id: 'pilate',
 		title: 'Pilate',
-		description: 'Pontius Pilate, the Roman governor of Judea who presided over Jesus\' trial and authorized his crucifixion, later overthrown by the Romans.',
+		description: 'Pontius Pilate, the Roman governor of Judea who presided over Jesus\' trial and handed him over to be impaled, later removed from office and ordered to Rome.',
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Pilate/',
 		href: '',
 		scripture: [],
-		date: '26ce-37ce',
+		date: '26ce-36ce',
 		tags: []
 	},
 	{
@@ -1018,7 +1018,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Proselyte/',
 		href: '',
 		scripture: [],
-		date: 'c.125bce-36ce',
+		date: '',
 		tags: []
 	},
 	{
@@ -1028,7 +1028,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Proverbs-Book-Of/',
 		href: '',
 		scripture: [],
-		date: '717bce',
+		date: 'c.717bce',
 		tags: []
 	},
 	{
@@ -1038,7 +1038,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Psalms-Book-Of/',
 		href: '',
 		scripture: [],
-		date: '50ce',
+		date: 'c.1513bce-c.460bce',
 		tags: []
 	},
 	{
@@ -1048,17 +1048,17 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Purim/',
 		href: '',
 		scripture: [],
-		date: '484bce-31ce',
+		date: 'c.483bce',
 		tags: []
 	},
 	{
 		id: 'quirinius',
 		title: 'Quirinius',
-		description: 'Publius Sulpicius Quirinius, the Roman governor of Syria who conducted the census that brought Joseph and Mary to Bethlehem for Jesus\' birth.',
+		description: 'Publius Sulpicius Quirinius, the Roman governor of Syria at the time of the registration ordered by Caesar Augustus that brought Joseph and Mary to Bethlehem for Jesus\' birth.',
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Quirinius/',
 		href: '',
 		scripture: [],
-		date: '21ce-c.49ce',
+		date: '12bce-21ce',
 		tags: []
 	},
 	{
@@ -1068,7 +1068,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Rachel/',
 		href: '',
 		scripture: [],
-		date: '1781bce',
+		date: '1781bce-c.1751bce',
 		tags: []
 	},
 	{
@@ -1108,7 +1108,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Samaria/',
 		href: '',
 		scripture: [],
-		date: '742bce-740bce',
+		date: 'c.950bce-740bce',
 		tags: []
 	},
 	{
@@ -1118,7 +1118,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Samaritan/',
 		href: '',
 		scripture: [],
-		date: '740bce-537bce',
+		date: '740bce-c.33ce',
 		tags: []
 	},
 	{
@@ -1128,33 +1128,33 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Sardis/',
 		href: '',
 		scripture: [],
-		date: '334bce-17ce',
+		date: 'c.96ce',
 		tags: []
 	},
 	{
 		id: 'sennacherib',
 		title: 'Sennacherib',
-		description: 'The Assyrian king who invaded Judah during Hezekiah\'s reign and besieged Jerusalem, but withdrew after 185,000 of his soldiers were killed by an angel.',
+		description: 'The Assyrian king who invaded Judah during the reign of Hezekiah and threatened Jerusalem, but withdrew after 185,000 of his soldiers were killed by an angel.',
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Sennacherib/',
 		href: '',
 		scripture: [],
-		date: '732bce',
+		date: '732bce-c.712bce',
 		tags: []
 	},
 	{
 		id: 'seth',
 		title: 'Seth',
-		description: 'The third son of Adam and Eve, born after Abel\'s death, through whom the promised line of descendants leading to the Messiah continued.',
+		description: 'A son of Adam and Eve, born after the death of Abel, through whom the promised line of descendants leading to the Messiah continued.',
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Seth/',
 		href: '',
 		scripture: [],
-		date: '2984bce',
+		date: '3896bce-2984bce',
 		tags: []
 	},
 	{
 		id: 'shem',
 		title: 'Shem',
-		description: 'The oldest son of Noah who was blessed along with his brothers after the Flood, and from whom the Semitic peoples, including the Israelites, descended.',
+		description: 'One of the three sons of Noah, likely the second, who was blessed along with his brothers after the Flood, and from whom the Semitic peoples, including the Israelites, descended.',
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Shem/',
 		href: '',
 		scripture: [],
@@ -1178,7 +1178,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Sisera/',
 		href: '',
 		scripture: [],
-		date: '537bce',
+		date: '',
 		tags: []
 	},
 	{
@@ -1188,7 +1188,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Smyrna/',
 		href: '',
 		scripture: [],
-		date: 'c.580bce',
+		date: 'c.96ce',
 		tags: []
 	},
 	{
@@ -1198,7 +1198,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Solomon/',
 		href: '',
 		scripture: [],
-		date: '1014bce-998bce',
+		date: '1037bce-998bce',
 		tags: []
 	},
 	{
@@ -1208,17 +1208,17 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Stoics/',
 		href: '',
 		scripture: [],
-		date: 'c.300bce-c.300ce',
+		date: 'c.50ce',
 		tags: []
 	},
 	{
 		id: 'syria',
 		title: 'Syria',
-		description: 'A region north of Israel, also called Aram, whose capital was Damascus, often in conflict with Israel and mentioned in connection with the conversion of Saul.',
+		description: 'A region north of Israel, called Aram in the Hebrew Scriptures, often at war with Israel and later a Roman province whose capital, Antioch, was Paul\'s missionary base.',
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Syria/',
 		href: '',
 		scripture: [],
-		date: 'c.46ce',
+		date: '64bce-c.46ce',
 		tags: []
 	},
 	{
@@ -1228,7 +1228,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Thessalonica/',
 		href: '',
 		scripture: [],
-		date: '315bce-c.50ce',
+		date: 'c.50ce-c.51ce',
 		tags: []
 	},
 	{
@@ -1238,7 +1238,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Thyatira/',
 		href: '',
 		scripture: [],
-		date: '55ce',
+		date: 'c.53ce-c.96ce',
 		tags: []
 	},
 	{
@@ -1258,7 +1258,7 @@ const insights: Cononical[] = [
 		source: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Uzziah/',
 		href: '',
 		scripture: [],
-		date: '778bce',
+		date: '845bce-778bce',
 		tags: []
 	},
 	{

@@ -22,20 +22,22 @@ export function parseDateRange(
 		return null;
 	}
 
-	const suffix = isBce ? 'bce' : 'ce';
-	const body = working.replace(new RegExp(`${suffix}$`), '');
-	const circa = /^c/.test(body);
-	const parts = body.split('-').map((p) => p.replace(/^c+/, ''));
+	// Each endpoint carries its own era ("31bce-117ce"); one without a suffix takes the final era.
+	const circa = /^c/.test(working);
+	const years = working
+		.split('-')
+		.map((p) => {
+			const bce = p.endsWith('bce') || (isBce && !p.endsWith('ce'));
+			const n = parseInt(p.replace(/^c+/, ''), 10);
+			return isNaN(n) ? null : bce ? -n : n;
+		})
+		.filter((n): n is number => n !== null);
+	if (years.length === 0) return null;
 
-	const nums = parts.map((p) => parseInt(p, 10)).filter((n) => !isNaN(n));
-	if (nums.length === 0) return null;
+	if (years.length === 1) return { start: years[0], circa };
 
-	if (nums.length === 1) {
-		return { start: isBce ? -nums[0] : nums[0], circa };
-	}
-
-	const start = isBce ? -nums[0] : nums[0];
-	const end = isBce ? -nums[nums.length - 1] : nums[nums.length - 1];
+	const start = years[0];
+	const end = years[years.length - 1];
 	return { start: Math.min(start, end), end: Math.max(start, end), circa };
 }
 
