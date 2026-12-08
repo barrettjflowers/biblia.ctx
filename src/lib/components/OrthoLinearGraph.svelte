@@ -353,6 +353,16 @@
 		display: none;
 	}
 
+	/* On narrow screens the timeline runs to the screen edges. */
+	@media (max-width: 600px) {
+		.graph-container {
+			margin-left: 0;
+			margin-right: 0;
+			padding-left: 0;
+			padding-right: 0;
+		}
+	}
+
 	.zoom-controls {
 		display: flex;
 		align-items: center;
