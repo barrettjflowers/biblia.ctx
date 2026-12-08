@@ -8,7 +8,6 @@
 	let yearsContext = $settings.yearsContext;
 	let dataset = $settings.dataset;
 	let viewType = $settings.viewType;
-	let saved = $state(false);
 
 	const datasetOptions = [
 		{ value: 'insight', label: `Insight Book (${insights.length} entries)` },
@@ -17,8 +16,6 @@
 
 	function saveSettings() {
 		settings.set({ yearsContext, dataset, viewType });
-		saved = true;
-		setTimeout(() => saved = false, 3000);
 	}
 </script>
 
@@ -47,9 +44,6 @@
 
 <main>
 	<div class="settings-wrap">
-		{#if saved}
-			<p class="saved-msg">Changes Saved</p>
-		{/if}
 		<div class="settings">
 		<div>
 			Dataset:
@@ -116,17 +110,5 @@
 	.settings > div:last-child {
 		margin-top: 1.25rem;
 		margin-bottom: 0;
-	}
-
-	.saved-msg {
-		position: fixed;
-		top: 9rem;
-		right: 1rem;
-		border: none;
-		margin: 1;
-		color: var(--accent-color);
-		font-weight: bold;
-		background-color: var(--input-bg);
-		padding: 0.5rem 1rem;
 	}
 </style>
