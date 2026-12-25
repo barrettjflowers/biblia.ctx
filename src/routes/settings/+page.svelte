@@ -11,7 +11,7 @@
 
 	const datasetOptions = [
 		{ value: 'insight', label: `Insight Book (${insights.length} entries)` },
-		{ value: 'composite', label: `Composite (${composite.length} entries)` }
+		{ value: 'composite', label: `Academic and Insight on the Scriptures (${composite.length} entries)` }
 	];
 
 	function saveSettings() {
@@ -54,14 +54,14 @@
 			</select>
 		</div>
 		<div>
-			<label for="view-type">View Type: </label>
+			<label for="view-type">View:</label>
 			<select name="view-type" id="view-type" bind:value={viewType}>
 				<option value="list"> List </option>
 				<option value="ortholinear"> Contextual Timeline </option>
 			</select>
 		</div>
 		<div>
-			<label for="years-context">Context Window: </label>
+			<label for="years-context">Context:</label>
 			<select id="years-context" bind:value={yearsContext}>
 				<option value={100}>100 years</option>
 				<option value={200}>200 years</option>
@@ -105,6 +105,10 @@
 
 	.settings > div {
 		margin-bottom: 0.2rem;
+	}
+
+	.settings select {
+		max-width: 100%;
 	}
 
 	.settings > div:last-child {

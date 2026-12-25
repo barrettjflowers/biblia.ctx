@@ -1392,6 +1392,16 @@ const examples: Cononical[] = [
 		description: 'First temple in Jerusalem built by King Solomon',
 		date: 'c. 950 BCE',
 		tags: ['israel', 'temple', 'jerusalem']
+	},
+	{
+		id: 'tel-dan-stele',
+		title: 'Tel Dan Stele',
+		description: 'Fragmentary Aramaean victory monument found at Dan, bearing the first known mention of the "House of David" outside the Bible.',
+		source: 'https://wol.jw.org/en/wol/d/r1/lp-e/502019226',
+		href: 'https://upload.wikimedia.org/wikipedia/commons/4/40/JRSLM_300116_Tel_Dan_Stele_01.jpg',
+		scripture: [],
+		date: 'c.900bce-c.801bce',
+		tags: ['inscription', 'aramaean', 'david', 'dan', 'hazael']
 	}
 ];
 
