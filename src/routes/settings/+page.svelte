@@ -10,8 +10,8 @@
 	let viewType = $settings.viewType;
 
 	const datasetOptions = [
-		{ value: 'insight', label: `Insight Book (${insights.length} entries)` },
-		{ value: 'composite', label: `Academic and Insight on the Scriptures (${composite.length} entries)` }
+		{ value: 'insight', label: `Insight on the Scriptures (${insights.length} entries)` },
+		{ value: 'composite', label: `Academic (${composite.length} entries)` }
 	];
 
 	function saveSettings() {
