@@ -46,7 +46,7 @@
 	<div class="settings-wrap">
 		<div class="settings">
 		<div>
-			Dataset:
+			<label for="search-type">Dataset:</label>
 			<select name="search-type" id="search-type" bind:value={dataset}>
 				{#each datasetOptions as option}
 					<option value={option.value}>{option.label}</option>
@@ -90,7 +90,8 @@
 		top: 0;
 		left: 0;
 		transform: none;
-		max-width: 300px;
+		width: fit-content;
+		max-width: calc(100% - 2rem);
 		margin: 3rem auto 0;
 	}
 
@@ -107,8 +108,19 @@
 		margin-bottom: 0.2rem;
 	}
 
+	.settings > div:not(:last-child) {
+		display: flex;
+		align-items: center;
+		gap: 0.5rem;
+	}
+
+	.settings label {
+		flex-shrink: 0;
+		white-space: nowrap;
+	}
+
 	.settings select {
-		max-width: 100%;
+		min-width: 0;
 	}
 
 	.settings > div:last-child {
